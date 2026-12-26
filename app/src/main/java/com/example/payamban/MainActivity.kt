@@ -33,7 +33,7 @@ class MainActivity : Activity() {
     private fun buildScreen() {
         val content = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
-            layoutDirection = LinearLayout.RTL
+            layoutDirection = android.view.View.LAYOUT_DIRECTION_RTL
             setPadding(32, 32, 32, 32)
         }
 
@@ -92,7 +92,7 @@ class MainActivity : Activity() {
     private fun field(hintText: String) = EditText(this).apply {
         hint = hintText
         textSize = 16f
-        singleLine = true
+        setSingleLine(true)
         setPadding(16, 8, 16, 8)
     }
 
